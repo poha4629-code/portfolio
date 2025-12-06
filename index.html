@@ -1,0 +1,1098 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>خبير لغة الجسد محمد ابو هاشم | الدورات، الأسعار، طرق الدفع</title>
+  <meta name="description" content="صفحة رسمية لدكتور لغة الجسد: تعريف شامل، الدورات المتاحة، الأسعار، طرق الدفع، آراء المتدربين، أسئلة شائعة، ونموذج حجز واستفسار." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a;
+      --panel:#111827;
+      --soft:#1f2937;
+      --accent:#10b981;
+      --accent-2:#f59e0b;
+      --text:#e5e7eb;
+      --muted:#9ca3af;
+      --danger:#ef4444;
+      --shadow:0 10px 25px rgba(0,0,0,.25);
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:"Cairo",system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Noto Sans",sans-serif;scroll-behavior:smooth}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:100%;max-width:1200px;margin:0 auto;padding:0 20px}
+    .btn{
+      display:inline-flex;align-items:center;gap:.6rem;padding:.9rem 1.2rem;border-radius:12px;
+      background:linear-gradient(135deg, var(--accent), #22c55e);color:#041a12;font-weight:700;box-shadow:var(--shadow);
+      transition:.25s ease; border:none; cursor:pointer
+    }
+    .btn:hover{transform:translateY(-2px);filter:saturate(1.15)}
+    .btn-outline{
+      background:transparent;color:var(--text);border:2px solid var(--accent);box-shadow:none
+    }
+    .chip{display:inline-block;padding:.35rem .7rem;border:1px solid var(--soft);border-radius:999px;color:var(--muted);font-size:.85rem}
+    .muted{color:var(--muted)}
+    header.nav{
+      position:sticky;top:0;z-index:1000;background:rgba(17,24,39,.75);backdrop-filter:blur(10px);border-bottom:1px solid #1f2937
+    }
+    .nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:.75rem 0}
+    .brand{display:flex;align-items:center;gap:.75rem}
+    .brand .logo{
+      width:42px;height:42px;border-radius:12px;background:radial-gradient(120px 60px at 20% 10%,#22c55e,transparent),radial-gradient(120px 60px at 90% 90%,#14b8a6,transparent),#064e3b;
+      display:flex;align-items:center;justify-content:center;color:#cffafe;font-weight:900;box-shadow:var(--shadow)
+    }
+    .navlinks{display:flex;gap:1rem;flex-wrap:wrap}
+    .navlinks a{padding:.5rem .8rem;border-radius:10px}
+    .navlinks a:hover{background:#0b1220}
+    .hero{
+      padding:60px 0;background:
+        radial-gradient(800px 300px at 80% 10%, rgba(34,197,94,.15), transparent),
+        radial-gradient(600px 300px at 10% 80%, rgba(245,158,11,.12), transparent)
+    }
+    .hero .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:center}
+    .hero h1{font-size:2.6rem;margin:.25rem 0 1rem;line-height:1.25}
+    .hero p{font-size:1.1rem;color:#cbd5e1}
+    .card{
+      background:linear-gradient(180deg, #0b1220, var(--panel));border:1px solid #1f2937;border-radius:var(--radius);
+      box-shadow:var(--shadow)
+    }
+    .profile{
+      padding:1.2rem;display:grid;grid-template-columns:84px 1fr;gap:1rem;align-items:center
+    }
+    .avatar{
+      width:84px;height:84px;border-radius:20px;overflow:hidden;border:2px solid #22c55e;background:#0b1220
+    }
+    .kpis{display:flex;gap:1rem;flex-wrap:wrap;margin-top:.75rem}
+    .kpis .item{flex:1;min-width:150px;padding:.7rem;background:#0b1220;border:1px solid #1f2937;border-radius:12px}
+    section{padding:64px 0}
+    .section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+    .section-title h2{margin:0;font-size:1.9rem}
+    .section-title p{margin:0;color:#cbd5e1}
+    .tabs{display:flex;gap:.6rem;flex-wrap:wrap}
+    .tabs .tab{padding:.5rem .9rem;border-radius:999px;border:1px solid #334155;background:#0b1220;color:#cbd5e1;cursor:pointer}
+    .tabs .tab.active{background:linear-gradient(135deg, #22c55e, #14b8a6);color:#062e26;border-color:#22c55e}
+    .courses-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .course-card{overflow:hidden}
+    .course-card .thumb{height:160px;background:#0b1220;display:flex;align-items:center;justify-content:center}
+    .course-card .thumb .tag{position:absolute;right:12px;top:12px}
+    .course-card .body{padding:1rem}
+    .course-card .title{margin:.3rem 0;font-size:1.2rem}
+    .course-card .meta{display:flex;gap:.75rem;color:#9ca3af;font-size:.9rem}
+    .price-badges{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+    .pill{padding:.35rem .6rem;border-radius:999px;background:#0b1220;border:1px solid #1f2937;color:#cbd5e1;font-size:.85rem}
+    .pricing{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:18px
+    }
+    .plan{padding:1.2rem}
+    .plan .head{display:flex;align-items:center;justify-content:space-between;margin-bottom:.6rem}
+    .plan .price{font-size:2rem;font-weight:900;color:#22c55e}
+    .plan ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+    .plan li{display:flex;gap:.6rem;align-items:flex-start}
+    .plan li .dot{width:10px;height:10px;border-radius:50%;background:#22c55e;margin-top:.35rem}
+    .plan .cta{margin-top:1rem;display:flex;gap:.6rem}
+    .methods-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .method{padding:1rem;text-align:center}
+    .method .icon{width:58px;height:58px;border-radius:14px;background:#0b1220;border:1px solid #1f2937;margin:0 auto 10px;display:flex;align-items:center;justify-content:center}
+    .faq{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .accordion{border:1px solid #1f2937;border-radius:12px;overflow:hidden}
+    .accordion .item{border-bottom:1px solid #1f2937}
+    .accordion .item:last-child{border-bottom:none}
+    .accordion .q{background:#0b1220;padding:1rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+    .accordion .a{padding:1rem;background:#0f172a;display:none;color:#cbd5e1}
+    .stars{color:#f59e0b}
+    .testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .testimonial{padding:1rem}
+    .schedule{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .slot{padding:1rem}
+    .slot .time{font-weight:700;color:#22c55e}
+    .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+    .form fieldset{border:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .form fieldset.full{grid-template-columns:1fr}
+    .form label{display:block;margin-bottom:.35rem;color:#cbd5e1}
+    .form input,.form select,.form textarea{
+      width:100%;padding:.85rem;border-radius:12px;border:1px solid #1f2937;background:#0b1220;color:#e5e7eb
+    }
+    .form .actions{display:flex;gap:.8rem;margin-top:.6rem}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .blog-card{padding:1rem}
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+    .gallery .ph{height:120px;border-radius:12px;background:#0b1220;border:1px solid #1f2937}
+    .cta-wide{padding:28px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    footer{padding:28px 0;border-top:1px solid #1f2937;background:#0b1220}
+    .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:16px}
+    .socials{display:flex;gap:.5rem}
+    .socials .badge{padding:.5rem .75rem;border:1px solid #1f2937;border-radius:10px;color:#cbd5e1;background:#0f172a}
+    .divider{height:1px;background:#1f2937;border:none;margin:24px 0}
+
+    /* Responsive */
+    @media (max-width:1080px){
+      .courses-grid,.pricing,.faq,.testimonials,.schedule,.gallery,.methods-grid,.footer-grid{grid-template-columns:1fr 1fr}
+      .hero .grid{grid-template-columns:1fr}
+    }
+    @media (max-width:720px){
+      .courses-grid,.pricing,.faq,.testimonials,.schedule,.gallery,.methods-grid,.footer-grid{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+      .nav .wrap{flex-wrap:wrap;gap:.75rem}
+    }
+
+    /* Utility badges */
+    .badge{display:inline-flex;align-items:center;gap:.45rem;padding:.4rem .6rem;border-radius:999px;background:#0b1220;border:1px solid #1f2937;color:#cbd5e1;font-weight:600;font-size:.85rem}
+    .badge .dot{width:8px;height:8px;border-radius:50%}
+    .dot-green{background:#22c55e}
+    .dot-gold{background:#f59e0b}
+    .dot-blue{background:#60a5fa}
+    .dot-red{background:#ef4444}
+
+    /* Modal */
+    .modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:2000}
+    .modal{max-width:720px;width:100%;background:#0b1220;border:1px solid #1f2937;border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+    .modal .head{padding:1rem;border-bottom:1px solid #1f2937;display:flex;align-items:center;justify-content:space-between}
+    .modal .content{padding:1rem;display:grid;gap:.75rem}
+    .close-x{background:transparent;border:none;color:#cbd5e1;font-size:1.25rem;cursor:pointer}
+    .hidden{display:none !important}
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container wrap">
+      <div class="brand">
+        <div class="logo">👁️</div>
+        <div>
+          <strong>خبير لغة الجسد محمد ابو هاشم</strong>
+          <div class="muted" style="font-size:.9rem">قراءة الإشارات، بناء الثقة، تأثير بلا كلام</div>
+        </div>
+      </div>
+      <nav class="navlinks">
+        <a href="#about">من هو محمد ابو هاشم </a>
+        <a href="#courses">الدورات</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#payments">طرق الدفع</a>
+        <a href="#faq">أسئلة شائعة</a>
+        <a href="#contact">تواصل وحجز</a>
+      </nav>
+      <div class="nav-cta">
+        <button class="btn" id="openBooking">احجز الآن</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="grid">
+        <div>
+          <span class="chip">معتمد دولياً • خبرة 12+ سنة</span>
+          <h1>اقرأ ما لا يُقال. طوّع لغة الجسد لتنجح في التفاوض، القيادة، والمقابلات.</h1>
+          <p>برنامج شامل من دورات عملية وكورسات متقدمة في تحليل الإشارات غير اللفظية، كشف الكذب، إدارة الانطباع، وبناء الحضور. صُممت لكل من يريد تأثيراً أكبر ونتائج ملموسة.</p>
+          <div style="display:flex;gap:.6rem;margin-top:1rem">
+            <a href="#courses" class="btn">استعرض الدورات</a>
+            <a href="#pricing" class="btn btn-outline">خطط الأسعار</a>
+          </div>
+          <div class="kpis">
+            <div class="item">
+              <div class="muted">المتدربون</div>
+              <div style="font-weight:900;font-size:1.4rem">+8,400</div>
+            </div>
+            <div class="item">
+              <div class="muted">معدل التقييم</div>
+              <div class="stars">★★★★★ <span class="muted">4.9/5</span></div>
+            </div>
+            <div class="item">
+              <div class="muted">شراكات</div>
+              <div style="font-weight:900;font-size:1.2rem">شركات عربية ودولية</div>
+            </div>
+          </div>
+        </div>
+        <div class="card profile">
+          <div class="avatar">
+            <!-- Placeholder avatar -->
+            <img alt="صورة الخبير" src="https://media-hbe1-1.cdn.whatsapp.net/v/t61.24694-24/418518596_1552497198957873_938903594848250089_n.jpg?ccb=11-4&oh=01_Q5Aa3AHAvvKyHwSyxThayVeCiJJ_PkkWYkcsisnwbULLGlgRiw&oe=6940F045&_nc_sid=5e03e0&_nc_cat=102" />
+          </div>
+          <div>
+            <h3 style="margin:.2rem 0">محمد ابو هاشم  </h3>
+            <p class="muted">خبير لغة الجسد والتحليل السلوكي، مدرّب قيادي ومستشار تفاوض، محاضر ضيف بعدة جامعات عربية.</p>
+            <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem">
+              <span class="badge"><span class="dot dot-green"></span> شهادات معتمدة</span>
+              <span class="badge"><span class="dot dot-gold"></span> حالات واقعية</span>
+              <span class="badge"><span class="dot dot-blue"></span> دعم مجتمعي</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>عن الخبير والمنهج</h2>
+        <p>رحلة ممتدة لتبسيط المعقد وتحويله إلى مهارات يومية قابلة للقياس</p>
+      </div>
+      <div class="grid-3">
+        <div class="card" style="padding:1rem">
+          <h4>الرؤية</h4>
+          <p class="muted">تمكين الأفراد والمؤسسات من استخدام الإشارات غير اللفظية لبناء الثقة، تخفيض سوء الفهم، وتعظيم التأثير المهني.</p>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.4rem">
+            <li>• تطبيق عملي بأمثلة عربية</li>
+            <li>• أدوات قياس للتحسّن</li>
+            <li>• أخلاقيات ومهنية عالية</li>
+          </ul>
+        </div>
+        <div class="card" style="padding:1rem">
+          <h4>الخبرات</h4>
+          <p class="muted">أكثر من 12 سنة تدريب واستشارات لفرق مبيعات، تفاوض، موارد بشرية، وخدمة عملاء في قطاعات متنوعة.</p>
+          <div class="kpis">
+            <div class="item"><div class="muted">ورش عمل</div><div style="font-weight:900">+300</div></div>
+            <div class="item"><div class="muted">استشارات</div><div style="font-weight:900">+120</div></div>
+          </div>
+        </div>
+        <div class="card" style="padding:1rem">
+          <h4>المنهج</h4>
+          <p class="muted">دمج النظريات الحديثة مع التمارين العملية، محاكاة فيديو، تقييمات قبل/بعد، ومشاريع قصيرة لكل متدرب.</p>
+          <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+            <span class="pill">تحليل الإيماءات</span>
+            <span class="pill">إدارة المسافة</span>
+            <span class="pill">تعابير الوجه</span>
+            <span class="pill">نبرة الصوت</span>
+          </div>
+        </div>
+      </div>
+      <hr class="divider">
+      <div class="card cta-wide">
+        <div>
+          <h3 style="margin:.3rem 0">ابدأ بخطوة بسيطة: تقييم لغة الجسد الشخصي</h3>
+          <p class="muted">اختبار قياس سريع مع تقرير مخصص ومقترحات تمارين لمدة أسبوع.</p>
+        </div>
+        <button class="btn" id="openAssessment">احجز التقييم</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses">
+    <div class="container">
+      <div class="section-title">
+        <h2>الدورات المتاحة</h2>
+        <div class="tabs" id="courseTabs">
+          <button class="tab active" data-filter="all">الكل</button>
+          <button class="tab" data-filter="foundations">أساسيات</button>
+          <button class="tab" data-filter="advanced">متقدمة</button>
+          <button class="tab" data-filter="corporate">شركات</button>
+          <button class="tab" data-filter="coaching">تدريب فردي</button>
+        </div>
+      </div>
+
+      <div class="courses-grid" id="coursesGrid">
+        <!-- Course card 1 -->
+        <div class="card course-card" data-category="foundations">
+          <div class="thumb" style="position:relative">
+            <span class="badge tag"><span class="dot dot-blue"></span> أساسيات</span>
+            <img alt="أساسيات لغة الجسد" src="https://images.unsplash.com/photo-1517260739337-5f3b1d8a9ea4?q=80&w=800&auto=format&fit=crop" />
+          </div>
+          <div class="body">
+            <div class="title">أساسيات لغة الجسد: القراءة الواثقة</div>
+            <p class="muted">مبادئ الإشارات غير اللفظية، الأخطاء الشائعة، وكيفية بناء انطباع أول قوي.</p>
+            <div class="meta">
+              <span>مدة: 12 ساعة</span>
+              <span>مستوى: مبتدئ</span>
+              <span>شهادة: متاحة</span>
+            </div>
+            <div class="price-badges">
+              <span class="pill">سعر حضوري: 1500 جنيه</span>
+              <span class="pill">أونلاين: 1200 جنيه</span>
+              <span class="pill">خصم للطلاب 20%</span>
+            </div>
+            <div style="margin-top:.7rem;display:flex;gap:.6rem">
+              <button class="btn btn-outline open-details" data-course="foundations-1">تفاصيل</button>
+              <button class="btn enroll" data-course="أساسيات لغة الجسد">احجز الآن</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course card 2 -->
+        <div class="card course-card" data-category="advanced">
+          <div class="thumb" style="position:relative">
+            <span class="badge tag"><span class="dot dot-gold"></span> متقدم</span>
+            <img alt="كشف الخداع" src="https://images.unsplash.com/photo-1520975922345-4f0432d51e7d?q=80&w=800&auto=format&fit=crop" />
+          </div>
+          <div class="body">
+            <div class="title">كشف الخداع والإشارات الدقيقة</div>
+            <p class="muted">التعرف على الميكرو-تعبيرات ومؤشرات التهرب والتوتر في سياقات المفاوضات والمقابلات.</p>
+            <div class="meta">
+              <span>مدة: 10 ساعات</span>
+              <span>مستوى: متقدم</span>
+              <span>مشاريع: 2</span>
+            </div>
+            <div class="price-badges">
+              <span class="pill">سعر حضوري: 1900 جنيه</span>
+              <span class="pill">أونلاين: 1600 جنيه</span>
+              <span class="pill">شهادة معتمدة</span>
+            </div>
+            <div style="margin-top:.7rem;display:flex;gap:.6rem">
+              <button class="btn btn-outline open-details" data-course="advanced-1">تفاصيل</button>
+              <button class="btn enroll" data-course="كشف الخداع">احجز الآن</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course card 3 -->
+        <div class="card course-card" data-category="corporate">
+          <div class="thumb" style="position:relative">
+            <span class="badge tag"><span class="dot dot-green"></span> شركات</span>
+            <img alt="لغة الجسد للمبيعات" src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=800&auto=format&fit=crop" />
+          </div>
+          <div class="body">
+            <div class="title">لغة الجسد للمبيعات وخدمة العملاء</div>
+            <p class="muted">بناء الثقة السريعة، قراءة مقاومة العميل، وتعديل الموقف لرفع معدلات الإغلاق.</p>
+            <div class="meta">
+              <span>مدة: 16 ساعة</span>
+              <span>مستوى: جميع المستويات</span>
+              <span>مناسب للفرق</span>
+            </div>
+            <div class="price-badges">
+              <span class="pill">عقود فرق: حسب العدد</span>
+              <span class="pill">خصومات للمجموعات</span>
+              <span class="pill">مواد خاصة بالشركة</span>
+            </div>
+            <div style="margin-top:.7rem;display:flex;gap:.6rem">
+              <button class="btn btn-outline open-details" data-course="corporate-1">تفاصيل</button>
+              <button class="btn enroll" data-course="مبيعات وخدمة العملاء">اطلب عرض شركة</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course card 4 -->
+        <div class="card course-card" data-category="coaching">
+          <div class="thumb" style="position:relative">
+            <span class="badge tag"><span class="dot dot-blue"></span> فردي</span>
+            <img alt="تدريب فردي" src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=800&auto=format&fit=crop" />
+          </div>
+          <div class="body">
+            <div class="title">تدريب فردي: حضور وتأثير شخصي</div>
+            <p class="muted">جلسات مخصصة مع خطة عملية لتحسين لغة الجسد في مواقفك اليومية.</p>
+            <div class="meta">
+              <span>مدة: جلسات 60 دقيقة</span>
+              <span>مستوى: حسب الحالة</span>
+            </div>
+            <div class="price-badges">
+              <span class="pill">الجلسة: 700 جنيه</span>
+              <span class="pill">باقة 5 جلسات: 3000 جنيه</span>
+            </div>
+            <div style="margin-top:.7rem;display:flex;gap:.6rem">
+              <button class="btn btn-outline open-details" data-course="coaching-1">تفاصيل</button>
+              <button class="btn enroll" data-course="تدريب فردي">احجز جلسة</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course card 5 -->
+        <div class="card course-card" data-category="advanced">
+          <div class="thumb" style="position:relative">
+            <span class="badge tag"><span class="dot dot-gold"></span> متقدم</span>
+            <img alt="التفاوض" src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=800&auto=format&fit=crop" />
+          </div>
+          <div class="body">
+            <div class="title">التفاوض غير اللفظي: السيطرة على المشهد</div>
+            <p class="muted">أطر المواقف، إدارة المسافة، وضبط الإيماءات لتحقيق توازن القوة أثناء التفاوض.</p>
+            <div class="meta">
+              <span>مدة: 14 ساعة</span>
+              <span>تمارين فيديو</span>
+            </div>
+            <div class="price-badges">
+              <span class="pill">حضوري: 1800 جنيه</span>
+              <span class="pill">أونلاين: 1500 جنيه</span>
+            </div>
+            <div style="margin-top:.7rem;display:flex;gap:.6rem">
+              <button class="btn btn-outline open-details" data-course="advanced-2">تفاصيل</button>
+              <button class="btn enroll" data-course="التفاوض غير اللفظي">احجز الآن</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course card 6 -->
+        <div class="card course-card" data-category="foundations">
+          <div class="thumb" style="position:relative">
+            <span class="badge tag"><span class="dot dot-blue"></span> أساسيات</span>
+            <img alt="المقابلات" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800&auto=format&fit=crop" />
+          </div>
+          <div class="body">
+            <div class="title">لغة الجسد في المقابلات الشخصية</div>
+            <p class="muted">تحضير الانطباع، إدارة التوتر، وتناسق الرسالة غير اللفظية مع إجاباتك.</p>
+            <div class="meta">
+              <span>مدة: 8 ساعات</span>
+              <span>مستوى: مبتدئ/متوسط</span>
+            </div>
+            <div class="price-badges">
+              <span class="pill">حضوري: 1200 جنيه</span>
+              <span class="pill">أونلاين: 950 جنيه</span>
+            </div>
+            <div style="margin-top:.7rem;display:flex;gap:.6rem">
+              <button class="btn btn-outline open-details" data-course="foundations-2">تفاصيل</button>
+              <button class="btn enroll" data-course="لغة الجسد للمقابلات">سجّل الآن</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:18px;display:flex;gap:.6rem">
+        <span class="chip">تحديثات شهرية على المحتوى</span>
+        <span class="chip">مواد قابلة للتحميل</span>
+        <span class="chip">مجتمع متدربين خاص</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-title">
+        <h2>خطط الأسعار</h2>
+        <p>اختر الخطة الأنسب لأهدافك ومسارك المهني</p>
+      </div>
+      <div class="pricing">
+        <div class="card plan">
+          <div class="head">
+            <h3>أساسي</h3>
+            <div class="price">950 جنيه</div>
+          </div>
+          <p class="muted">دخول دورة واحدة أساسية مع شهادة حضور.</p>
+          <ul>
+            <li><span class="dot"></span><div>دورة أساسيات أو مقابلات</div></li>
+            <li><span class="dot"></span><div>مجتمع المتدربين لمدة شهر</div></li>
+            <li><span class="dot"></span><div>مواد قابلة للتحميل</div></li>
+          </ul>
+          <div class="cta">
+            <button class="btn enroll" data-course="خطة أساسي">اشترك</button>
+            <button class="btn btn-outline" id="openPayments">طرق الدفع</button>
+          </div>
+        </div>
+        <div class="card plan" style="border:2px solid #22c55e">
+          <div class="head">
+            <h3>احترافي</h3>
+            <div class="price">1600 جنيه</div>
+          </div>
+          <p class="muted">الوصول لدورتين، تقييم قبل/بعد، ودعم أسئلة مباشر.</p>
+          <ul>
+            <li><span class="dot"></span><div>اختيار دورتين (أساسي + متقدم)</div></li>
+            <li><span class="dot"></span><div>تقييم شخصي وتشخيص فجوات</div></li>
+            <li><span class="dot"></span><div>جلسة متابعة 30 دقيقة</div></li>
+          </ul>
+          <div class="cta">
+            <button class="btn enroll" data-course="خطة احترافي">اشترك</button>
+            <button class="btn btn-outline" id="openPayments2">طرق الدفع</button>
+          </div>
+        </div>
+        <div class="card plan">
+          <div class="head">
+            <h3>شركات</h3>
+            <div class="price">مخصص</div>
+          </div>
+          <p class="muted">برامج مصممة للفرق: محتوى خاص، قياسات أداء، وتدريب عملي.</p>
+          <ul>
+            <li><span class="dot"></span><div>عقود مرنة حسب العدد</div></li>
+            <li><span class="dot"></span><div>نماذج تقييم ومؤشرات قياس</div></li>
+            <li><span class="dot"></span><div>جلسات محاكاة فيديو</div></li>
+          </ul>
+          <div class="cta">
+            <button class="btn" id="requestProposal">اطلب عرض سعر</button>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:12px" class="muted">الأسعار قد تتغير حسب العروض الموسمية والخصومات للطلاب والمجموعات.</div>
+    </div>
+  </section>
+
+  <!-- Payments -->
+  <section id="payments">
+    <div class="container">
+      <div class="section-title">
+        <h2>طرق الدفع</h2>
+        <p>خيارات آمنة ومرنة تناسب الجميع</p>
+      </div>
+      <div class="methods-grid">
+        <div class="card method">
+          <div class="icon">💳</div>
+          <h4>بطاقات بنكية</h4>
+          <p class="muted">فيزا، ماستر كارد عبر بوابة دفع آمنة.</p>
+        </div>
+        <div class="card method">
+          <div class="icon">📱</div>
+          <h4>محافظ إلكترونية</h4>
+          <p class="muted">فودافون كاش، اتصالات كاش، أورنج موني.</p>
+        </div>
+        <div class="card method">
+          <div class="icon">🏦</div>
+          <h4>تحويل بنكي</h4>
+          <p class="muted">تحويل محلي داخل مصر، تأكيد خلال 24 ساعة.</p>
+        </div>
+        <div class="card method">
+          <div class="icon">💵</div>
+          <h4>دفع نقدي</h4>
+          <p class="muted">متاح في الورش الحضورية بالإسكندرية والقاهرة.</p>
+        </div>
+      </div>
+      <div style="margin-top:16px;display:flex;gap:.6rem;flex-wrap:wrap">
+        <span class="badge"><span class="dot dot-green"></span> سياسة استرداد 7 أيام</span>
+        <span class="badge"><span class="dot dot-blue"></span> فواتير إلكترونية</span>
+        <span class="badge"><span class="dot dot-gold"></span> خطط تقسيط محدودة</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-title">
+        <h2>أسئلة شائعة</h2>
+        <p>كل ما تحتاج معرفته قبل التسجيل</p>
+      </div>
+      <div class="faq">
+        <div class="card accordion">
+          <div class="item">
+            <div class="q">هل تُقدم شهادة معتمدة؟ <span>＋</span></div>
+            <div class="a">نعم، تُقدم شهادة حضور إلكترونية، وببرامج محددة شهادة معتمدة بعد تقييم عملي.</div>
+          </div>
+          <div class="item">
+            <div class="q">هل المحتوى مناسب للمبتدئين؟ <span>＋</span></div>
+            <div class="a">يوجد مسارات للبدء من الصفر، مع تمارين تدريجية ودعم أسئلة مباشر.</div>
+          </div>
+          <div class="item">
+            <div class="q">هل يوجد استرداد؟ <span>＋</span></div>
+            <div class="a">يمكن الاسترداد خلال 7 أيام من الدفع للدورات الأونلاين، وفق الشروط.</div>
+          </div>
+          <div class="item">
+            <div class="q">هل تُوفرون تدريب شركات؟ <span>＋</span></div>
+            <div class="a">نعم، مع تصميم محتوى خاص ومؤشرات قياس أداء للفرق.</div>
+          </div>
+        </div>
+        <div class="card" style="padding:1rem">
+          <h4>تواصل مباشر</h4>
+          <p class="muted">للاستفسارات السريعة، اترك رسالة وسنعاود الرد خلال 24 ساعة.</p>
+          <form class="form" id="quickForm">
+            <fieldset class="full">
+              <div>
+                <label>الاسم الكامل</label>
+                <input type="text" name="name" placeholder="اكتب اسمك" required>
+              </div>
+            </fieldset>
+            <fieldset>
+              <div>
+                <label>البريد الإلكتروني</label>
+                <input type="email" name="email" placeholder="name@example.com" required>
+              </div>
+              <div>
+                <label>الهاتف</label>
+                <input type="tel" name="phone" placeholder="01xxxxxxxxx" required>
+              </div>
+            </fieldset>
+            <fieldset class="full">
+              <div>
+                <label>سؤالك</label>
+                <textarea name="message" rows="4" placeholder="اكتب سؤالك هنا..." required></textarea>
+              </div>
+            </fieldset>
+            <div class="actions">
+              <button class="btn" type="submit">إرسال</button>
+              <button class="btn btn-outline" type="reset">مسح</button>
+            </div>
+            <div id="quickStatus" class="muted" style="margin-top:.6rem"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-title">
+        <h2>آراء المتدربين</h2>
+        <p>تجارب واقعية ونتائج ملموسة</p>
+      </div>
+      <div class="testimonials">
+        <div class="card testimonial">
+          <div class="stars">★★★★★</div>
+          <p>"البرنامج غير طريقة حضوري بالمقابلات. حسّنت الثقة وقلّ التوتر بشكل ملحوظ."</p>
+          <div class="muted">مها سامي • موارد بشرية</div>
+        </div>
+        <div class="card testimonial">
+          <div class="stars">★★★★★</div>
+          <p>"دورة المبيعات رفعت معدل الإغلاق 18% خلال شهرين. توصيات عملية وقياس واضح."</p>
+          <div class="muted">عمر خالد • فريق مبيعات</div>
+        </div>
+        <div class="card testimonial">
+          <div class="stars">★★★★☆</div>
+          <p>"التدريب الفردي ساعدني أضبط الإيماءات أثناء التفاوض. المحتوى عميق وعملي."</p>
+          <div class="muted">ليلى الجندي • تفاوض</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule">
+    <div class="container">
+      <div class="section-title">
+        <h2>الجدول القادم</h2>
+        <p>مواعيد حضورية وأونلاين مرنة</p>
+      </div>
+      <div class="schedule">
+        <div class="card slot">
+          <div class="time">السبت القادم • 6:00 مساءً</div>
+          <div class="muted">أساسيات لغة الجسد (أونلاين)</div>
+          <button class="btn enroll" data-course="أساسيات - السبت">احجز</button>
+        </div>
+        <div class="card slot">
+          <div class="time">الأحد • 5:00 مساءً</div>
+          <div class="muted">كشف الخداع (حضوري - الإسكندرية)</div>
+          <button class="btn enroll" data-course="كشف الخداع - الأحد">احجز</button>
+        </div>
+        <div class="card slot">
+          <div class="time">الثلاثاء • 7:00 مساءً</div>
+          <div class="muted">التفاوض غير اللفظي (أونلاين)</div>
+          <button class="btn enroll" data-course="التفاوض - الثلاثاء">احجز</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog / Resources -->
+  <section id="blog">
+    <div class="container">
+      <div class="section-title">
+        <h2>مقالات وموارد</h2>
+        <p>نصائح مختصرة وأفكار قابلة للتطبيق</p>
+      </div>
+      <div class="grid-3">
+        <div class="card blog-card">
+          <h4>5 إشارات بسيطة تزيد تأثيرك</h4>
+          <p class="muted">اتصال بصري متوازن، وضعية مفتوحة، إيماءات مدروسة، سرعة خطاب، وابتسامة صادقة.</p>
+          <a href="#" class="btn btn-outline">قراءة سريعة</a>
+        </div>
+        <div class="card blog-card">
+          <h4>تعابير الوجه: متى تكون دقيقة؟</h4>
+          <p class="muted">السياق أولاً، ثم التناسق مع الصوت والكلمات، وبعدها مدة الإشارة ووقت ظهورها.</p>
+          <a href="#" class="btn btn-outline">اقرأ المزيد</a>
+        </div>
+        <div class="card blog-card">
+          <h4>أخلاقيات استخدام لغة الجسد</h4>
+          <p class="muted">الهدف بناء فهم واحترام، وليس التلاعب. ركّز على الوضوح والثقة المتبادلة.</p>
+          <a href="#" class="btn btn-outline">تفاصيل</a>
+        </div>
+      </div>
+      <hr class="divider">
+      <div class="gallery">
+        <div class="ph"></div>
+        <div class="ph"></div>
+        <div class="ph"></div>
+        <div class="ph"></div>
+        <div class="ph"></div>
+        <div class="ph"></div>
+        <div class="ph"></div>
+        <div class="ph"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>تواصل وحجز</h2>
+        <p>نسعد باستفساراتك وحجوزاتك</p>
+      </div>
+      <div class="contact-grid">
+        <div class="card" style="padding:1rem">
+          <form class="form" id="bookingForm">
+            <fieldset>
+              <div>
+                <label>الاسم الكامل</label>
+                <input type="text" name="fullName" placeholder="اسمك كما سيظهر في الشهادة" required>
+              </div>
+              <div>
+                <label>البريد الإلكتروني</label>
+                <input type="email" name="email" placeholder="name@example.com" required>
+              </div>
+            </fieldset>
+            <fieldset>
+              <div>
+                <label>الهاتف</label>
+                <input type="tel" name="phone" placeholder="01xxxxxxxxx" required>
+              </div>
+              <div>
+                <label>اختر الدورة</label>
+                <select name="course" required>
+                  <option value="">— اختر —</option>
+                  <option>أساسيات لغة الجسد</option>
+                  <option>كشف الخداع والإشارات الدقيقة</option>
+                  <option>لغة الجسد للمبيعات وخدمة العملاء</option>
+                  <option>التفاوض غير اللفظي</option>
+                  <option>لغة الجسد في المقابلات الشخصية</option>
+                  <option>تدريب فردي (جلسة/باقة)</option>
+                </select>
+              </div>
+            </fieldset>
+            <fieldset>
+              <div>
+                <label>نمط الحضور</label>
+                <select name="mode" required>
+                  <option>حضوري</option>
+                  <option>أونلاين مباشر</option>
+                </select>
+              </div>
+              <div>
+                <label>المدينة</label>
+                <input type="text" name="city" placeholder="الإسكندرية، القاهرة، ..." required>
+              </div>
+            </fieldset>
+            <fieldset class="full">
+              <div>
+                <label>ملاحظات</label>
+                <textarea name="notes" rows="4" placeholder="اكتب أي تفاصيل إضافية مهمة"></textarea>
+              </div>
+            </fieldset>
+            <div class="actions">
+              <button class="btn" type="submit">تأكيد الحجز</button>
+              <button class="btn btn-outline" type="reset">إعادة ضبط</button>
+            </div>
+            <div id="bookingStatus" class="muted" style="margin-top:.6rem"></div>
+          </form>
+        </div>
+        <div class="card" style="padding:1rem">
+          <h4>بيانات التواصل</h4>
+          <p class="muted">مكتب الإسكندرية • سموحة، Qesm 2nd El Raml</p>
+          <div style="display:grid;gap:.4rem">
+            <div class="badge"><span class="dot dot-blue"></span> بريد: info@bodylangexpert.eg</div>
+            <div class="badge"><span class="dot dot-green"></span> واتساب: 01xxxxxxxxx</div>
+            <div class="badge"><span class="dot dot-gold"></span> ساعات الرد: 10 صباحاً - 7 مساءً</div>
+          </div>
+          <hr class="divider">
+          <h4>اشترك في القائمة البريدية</h4>
+          <form class="form" id="newsletterForm">
+            <fieldset class="full">
+              <div>
+                <label>بريدك الإلكتروني</label>
+                <input type="email" name="newsletterEmail" placeholder="name@example.com" required>
+              </div>
+            </fieldset>
+            <div class="actions">
+              <button class="btn" type="submit">اشترك</button>
+              <button class="btn btn-outline" type="reset">مسح</button>
+            </div>
+            <div id="newsletterStatus" class="muted" style="margin-top:.6rem"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="card cta-wide">
+        <div>
+          <h3 style="margin:.3rem 0">جاهز تبدأ؟ اختر دورتك واحجز مقعدك الآن</h3>
+          <p class="muted">أماكن محدودة لكل مجموعة لضمان التفاعل والجودة.</p>
+        </div>
+        <a href="#courses" class="btn">ابدأ الاختيار</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand">
+            <div class="logo">👁️</div>
+            <div>
+              <strong>دكتور لغة الجسد</strong>
+              <div class="muted" style="font-size:.9rem">تأثيرك يبدأ قبل الكلام</div>
+            </div>
+          </div>
+          <p class="muted" style="margin-top:.6rem">حقوق النشر © 2025. جميع الحقوق محفوظة.</p>
+          <div class="socials" style="margin-top:.6rem">
+            <span class="badge">فيسبوك</span>
+            <span class="badge">لينكدإن</span>
+            <span class="badge">يوتيوب</span>
+          </div>
+        </div>
+        <div>
+          <h4>روابط</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.35rem">
+            <li><a href="#about">عن الدكتور</a></li>
+            <li><a href="#courses">الدورات</a></li>
+            <li><a href="#pricing">الأسعار</a></li>
+            <li><a href="#payments">طرق الدفع</a></li>
+            <li><a href="#faq">أسئلة شائعة</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>سياسات</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.35rem">
+            <li><a href="#">شروط الاستخدام</a></li>
+            <li><a href="#">سياسة الخصوصية</a></li>
+            <li><a href="#">الاسترداد</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>تواصل</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.35rem">
+            <li>الإسكندرية • Qesm 2nd El Raml</li>
+            <li>البريد: info@bodylangexpert.eg</li>
+            <li>الهاتف: 01xxxxxxxxx</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal: Course Details -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="head">
+        <strong id="modalTitle">تفاصيل الدورة</strong>
+        <button class="close-x" id="closeModal">✕</button>
+      </div>
+      <div class="content" id="modalContent">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Tabs filtering
+    const tabs = document.querySelectorAll('#courseTabs .tab');
+    const cards = document.querySelectorAll('#coursesGrid .course-card');
+    tabs.forEach(tab=>{
+      tab.addEventListener('click',()=>{
+        tabs.forEach(t=>t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.dataset.filter;
+        cards.forEach(card=>{
+          card.style.display = (filter==='all' || card.dataset.category===filter) ? 'block' : 'none';
+        });
+      });
+    });
+
+    // Accordion FAQ
+    document.querySelectorAll('.accordion .q').forEach(q=>{
+      q.addEventListener('click',()=>{
+        const a = q.nextElementSibling;
+        const open = a.style.display==='block';
+        document.querySelectorAll('.accordion .a').forEach(el=>el.style.display='none');
+        document.querySelectorAll('.accordion .q span').forEach(s=>s.textContent='＋');
+        a.style.display = open ? 'none' : 'block';
+        q.querySelector('span').textContent = open ? '＋' : '－';
+      });
+    });
+
+    // Modal for course details
+    const backdrop = document.getElementById('modalBackdrop');
+    const closeModalBtn = document.getElementById('closeModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalContent = document.getElementById('modalContent');
+
+    const DETAILS = {
+      'foundations-1': {
+        title:'أساسيات لغة الجسد: القراءة الواثقة',
+        points:[
+          'مبادئ غير لفظية: الموقف، الإيماءات، تعابير الوجه، الاتصال البصري',
+          'أخطاء التفسير الشائعة وسياقاتها',
+          'تمارين فيديو قصيرة مع تغذية راجعة',
+          'بناء انطباع أول قوي وثابت'
+        ],
+        outcomes:[
+          'رفع الوعي بالإشارات',
+          'تقليل سوء الفهم',
+          'تحسين حضورك الشخصي في المواقف اليومية'
+        ]
+      },
+      'advanced-1': {
+        title:'كشف الخداع والإشارات الدقيقة',
+        points:[
+          'الميكرو-تعبيرات وكيفية ملاحظتها',
+          'مؤشرات التوتر والتهرب والسرد المتناقض',
+          'أطر أخلاقية للتعامل مع الشك',
+          'محاكاة مقابلات وتفاوض'
+        ],
+        outcomes:[
+          'تقييم أكثر دقة للتناسق',
+          'تحسين أسئلة التوضيح',
+          'تجنب القفز لاستنتاجات خاطئة'
+        ]
+      },
+      'corporate-1': {
+        title:'لغة الجسد للمبيعات وخدمة العملاء',
+        points:[
+          'بناء الثقة السريعة وإزالة مقاومة العميل',
+          'ضبط الإيماءات ونبرة الصوت حسب شخصية العميل',
+          'إشارات نهاية الحديث والموافقة',
+          'قوائم مراقبة أداء للفِرق'
+        ],
+        outcomes:[
+          'رفع معدلات الإغلاق',
+          'تقليل الشكاوى',
+          'تحسين تجربة العميل'
+        ]
+      },
+      'coaching-1': {
+        title:'تدريب فردي: حضور وتأثير شخصي',
+        points:[
+          'تقييم شخصي للغة الجسد الحالية',
+          'خطة تمارين أسبوعية مع قياس قبل/بعد',
+          'تغذية راجعة مباشرة',
+          'تحضير لموقف محدد (مقابلة/عرض/تفاوض)'
+        ],
+        outcomes:[
+          'تحسين واضح في السيطرة على الإيماءات',
+          'تنسيق الرسائل اللفظية وغير اللفظية',
+          'زيادة الثقة تحت الضغط'
+        ]
+      },
+      'advanced-2': {
+        title:'التفاوض غير اللفظي: السيطرة على المشهد',
+        points:[
+          'إدارة المسافة وتوازن القوة',
+          'أطر المواقف وإعادة صياغة المشهد',
+          'توقيت الإشارات وإغلاق الاتفاق',
+          'تمارين لعبة أدوار بالفيديو'
+        ],
+        outcomes:[
+          'تحسين القدرة على قيادة الحوار',
+          'قراءة مقاومة الأطراف',
+          'إغلاق أقوى مع حضور مميز'
+        ]
+      },
+      'foundations-2': {
+        title:'لغة الجسد في المقابلات الشخصية',
+        points:[
+          'تحضير الانطباع الأول',
+          'إدارة التوتر واليدين والجلوس',
+          'تناسق الرسائل مع الإجابات',
+          'محاكاة أسئلة شائعة'
+        ],
+        outcomes:[
+          'حضور مهني ثابت',
+          'تقليل إشارات التوتر غير الضرورية',
+          'نقاط قوة واضحة لدى لجنة المقابلة'
+        ]
+      }
+    };
+
+    function openModal(courseKey){
+      const data = DETAILS[courseKey];
+      if(!data) return;
+      modalTitle.textContent = data.title;
+      modalContent.innerHTML = `
+        <div>
+          <h4>المحتوى</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.4rem">
+            ${data.points.map(p=>`<li>• ${p}</li>`).join('')}
+          </ul>
+        </div>
+        <div>
+          <h4>المخرجات المتوقعة</h4>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.4rem">
+            ${data.outcomes.map(p=>`<li>• ${p}</li>`).join('')}
+          </ul>
+        </div>
+        <div style="display:flex;gap:.6rem">
+          <button class="btn enroll" data-course="${data.title}">احجز هذه الدورة</button>
+          <a href="#pricing" class="btn btn-outline">اطلع على الأسعار</a>
+        </div>
+      `;
+      backdrop.style.display = 'flex';
+    }
+
+    document.querySelectorAll('.open-details').forEach(btn=>{
+      btn.addEventListener('click',()=>openModal(btn.dataset.course));
+    });
+    closeModalBtn.addEventListener('click',()=>backdrop.style.display='none');
+    backdrop.addEventListener('click',(e)=>{ if(e.target===backdrop) backdrop.style.display='none'; });
+
+    // Enroll buttons prefill
+    document.querySelectorAll('.enroll').forEach(btn=>{
+      btn.addEventListener('click',()=>{
+        const course = btn.dataset.course || '';
+        const select = document.querySelector('#bookingForm select[name="course"]');
+        if(select){
+          const options = Array.from(select.options).map(o=>o.text);
+          if(!options.includes(course)){
+            // If not in options, set custom value
+            select.value = '';
+          } else {
+            select.value = course;
+          }
+          window.location.hash = '#contact';
+          document.querySelector('input[name="fullName"]').focus();
+        }
+      });
+    });
+
+    // Forms simple validation and fake submit
+    function setStatus(el, msg, ok=true){
+      el.textContent = msg;
+      el.style.color = ok ? '#22c55e' : '#ef4444';
+    }
+
+    document.getElementById('bookingForm').addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const form = e.target;
+      const status = document.getElementById('bookingStatus');
+      const required = ['fullName','email','phone','course','mode','city'];
+      for(const name of required){
+        const input = form.querySelector(`[name="${name}"]`);
+        if(!input || !input.value.trim()){
+          setStatus(status, 'يرجى ملء جميع الحقول المطلوبة.', false);
+          return;
+        }
+      }
+      setStatus(status, 'تم استلام طلب الحجز. سنتواصل خلال 24 ساعة لتأكيد التفاصيل.', true);
+      form.reset();
+    });
+
+    document.getElementById('quickForm').addEventListener('submit',(e)=>{
+      e.preventDefault();
+      const status = document.getElementById('quickStatus');
+      setStatus(status,'تم إرسال سؤالك بنجاح. سنعاود الرد عبر البريد خلال 24 ساعة.',true);
+      e.target.reset();
+    });
+
+    document.getElementById('newsletterForm').addEventListener('submit',(e)=>{
+      e.preventDefault();
+      const status = document.getElementById('newsletterStatus');
+      setStatus(status,'تم الاشتراك في القائمة البريدية. أهلاً بك!',true);
+      e.target.reset();
+    });
+
+    // Header CTAs
+    document.getElementById('openBooking').addEventListener('click',()=>{
+      window.location.hash = '#contact';
+      document.querySelector('input[name="fullName"]').focus();
+    });
+    document.getElementById('openAssessment').addEventListener('click',()=>{
+      openModal('coaching-1');
+    });
+    document.getElementById('openPayments')?.addEventListener('click',()=>window.location.hash='#payments');
+    document.getElementById('openPayments2')?.addEventListener('click',()=>window.location.hash='#payments');
+
+    document.getElementById('requestProposal')?.addEventListener('click',()=>{
+      alert('سنجهز لك عرض سعر مخصص خلال 48 ساعة. رجاءً املأ نموذج الحجز مع اختيار "شركات".');
+      window.location.hash = '#contact';
+    });
+  </script>
+</body>
+</html>
+```
